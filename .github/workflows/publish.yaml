@@ -26,6 +26,18 @@ jobs:
     if: github.repository_owner != 'HugoBlox'
     runs-on: ubuntu-latest
     steps:
+    - name: Check Pages publishing source
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        if ! build_type=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type'); then
+          echo '::error::Could not read the GitHub Pages settings for this repository.'
+          exit 1
+        fi
+        if [[ "$build_type" != workflow ]]; then
+          echo "::error::Set Source to GitHub Actions at $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/settings/pages. Branch publishing can replace the Hugo homepage with README.md."
+          exit 1
+        fi
     - name: Checkout
       uses: actions/checkout@v4
       with:
@@ -53,6 +65,12 @@ jobs:
         hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
     - name: Generate Pagefind search index
       run: npx pagefind --site "public"
+    - name: Verify generated homepage
+      run: |
+        if ! grep -Fq 'id=intro-title' public/index.html && ! grep -Fq 'id="intro-title"' public/index.html; then
+          echo '::error::Hugo did not generate the portfolio homepage at public/index.html.'
+          exit 1
+        fi
     - name: Upload artifact
       uses: actions/upload-pages-artifact@v3
       with:

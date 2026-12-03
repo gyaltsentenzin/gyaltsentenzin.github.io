@@ -39,4 +39,4 @@ tar -xzf hugo.tar.gz hugo && mv hugo hugo-0.136.5 && rm hugo.tar.gz && cd ..
 
 Pushes to `main` run `.github/workflows/publish.yaml` (Hugo build → GitHub Pages). No Netlify config.
 
-**One-time setup:** in the GitHub repo go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions** (not “Deploy from a branch”). The old static `index.html` workflow no longer applies.
+Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. If the live site shows this README, GitHub Pages is publishing the repository root from a branch. Change the source setting and run **Deploy website to GitHub Pages** from the Actions tab on `main`. The workflow checks the publishing source and verifies that the build contains the portfolio homepage before uploading it.
