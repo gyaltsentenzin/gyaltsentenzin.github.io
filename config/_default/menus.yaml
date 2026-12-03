@@ -2,7 +2,7 @@ main:
   - name: Bio
     url: /
     weight: 10
-  - name: Projects
+  - name: Works
     url: /#publications
     weight: 20
   - name: News

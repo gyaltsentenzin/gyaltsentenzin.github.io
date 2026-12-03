@@ -9,7 +9,7 @@ Visual design adapted from [David Baek](https://dbaek.org/) / [david-baek/dbaek]
 | What | Where |
 |------|--------|
 | Homepage intro, News, footer | `layouts/landing/index.html` |
-| Featured projects | `data/publications.json` |
+| Featured works | `data/publications.json` |
 | Project thumbnails | `static/images/publications/` |
 | CV PDF | replace `static/uploads/resume.pdf` |
 | Profile photo | `content/authors/admin/avatar.png` |
@@ -17,7 +17,7 @@ Visual design adapted from [David Baek](https://dbaek.org/) / [david-baek/dbaek]
 | Nav links | `config/_default/menus.yaml` |
 | Author profile metadata | `content/authors/admin/_index.md` |
 
-Featured project fields in `publications.json`: `title`, `authors` (Markdown; use `**bold**` for your name), `venue`, `summary`, `paper_url` / `code_url` / `x_url` (empty string hides the link), `image`, `image_alt`, optional `award` / `bibtex`.
+Featured work fields in `publications.json`: `title`, `authors` (Markdown; use `**bold**` for your name), `venue`, `summary`, `paper_url` / `code_url` / `x_url`, optional `image` with `image_alt`, and optional `award` / `bibtex`. Omit a link or leave it empty to hide it.
 
 ## Local preview
 

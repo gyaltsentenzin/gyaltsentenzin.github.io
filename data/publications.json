@@ -1,5 +1,13 @@
 [
   {
+    "id": "anchoropt",
+    "title": "AnchorOpt: Structured Runtime-Control Optimization for Tool-Using Agents",
+    "authors": "**Tenzin Gyaltsen**, Charlie Liu, and Wei Sun.",
+    "venue": "NeurIPS 2026 MLXOR Workshop",
+    "summary": "Introduces a framework that traces agent failures to specific runtime decisions and optimizes when agents call tools, update state, retry, or stop.",
+    "paper_url": "https://openreview.net/forum?id=4CCVtcnGGu"
+  },
+  {
     "id": "mac-gpt",
     "title": "Mac-GPT: A Fine-Tuned Campus Assistant for Macalester College",
     "authors": "**Tenzin Gyaltsen**, Aalyan Arif Mahmood, Haris Ahmed, and Salman Ijaz.",
