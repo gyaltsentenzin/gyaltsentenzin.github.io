@@ -1,5 +1,13 @@
 [
   {
+    "id": "anchoropt-iclr",
+    "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+    "authors": "Wei Sun, **Tenzin Gyaltsen**, Ruofeng Liu, and Linh Tran.",
+    "venue": "ICLR 2027 (accepted)",
+    "summary": "Traces agent failures to specific runtime decisions and optimizes when agents call tools, update persistent state, or recover from errors.",
+    "paper_url": "https://arxiv.org/abs/2612.25069"
+  },
+  {
     "id": "anchoropt",
     "title": "AnchorOpt: Structured Runtime-Control Optimization for Tool-Using Agents",
     "authors": "**Tenzin Gyaltsen**, Charlie Liu, and Wei Sun.",
